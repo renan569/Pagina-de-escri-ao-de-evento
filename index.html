@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" href="7538677.png" type="exemolo2/evento.png">
+  <title>Evento Online - Inscrição</title>
+  <link rel="icon" type="image/x-icon" href="https://www.brasilcode.com.br/wp-content/uploads/2020/05/HTML-e-CSS-Guia-basico.png">
+  <script src="script.js"defer></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: linear-gradient(90deg, #131211, #0b07e9);
+    }
+
+    h1 {
+      text-align: center;
+      color: #f7f7f8;
+      transition: none;
+      background: linear-gradient(90deg, #0843e7, #d5e4de);
+      
+      
+    }
+    ol {
+      margin: 25px none 25px 50px;
+      max-width: 2100px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      background: linear-gradient(90deg, #e7a008, #0b07e9);
+      
+    }
+    
+
+    form {
+      margin: 30px auto;
+      max-width: 600px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #004aad;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #003580;
+      
+    }
+
+    table {
+      width: 100%;
+      max-width: 800px;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    
+
+    table th, table td {
+      border: 1px solid #0a0909;
+      padding: 12px;
+      text-align: left;
+    }
+
+    table th {
+      background: #0a0ae7;
+      color: #a7a7e7;
+    }
+    a button {
+      display: flex;
+      text-align: center;
+      margin: 20px 0;
+      color: #f3f8f3;
+      text-decoration: none;
+      padding: 10px 20px;
+      background: #02af11;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-shadow: #f5f0f5 1px 1px 2px;
+      
+      
+      
+      
+     
+    }
+    div#conteiner {
+     max-width: 250px;
+      margin: 80px auto;
+      
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      background: linear-gradient(90deg, #f0f1a2, #0b07e9);
+      
+    }
+  
+  
+
+    div.card {
+      max-width: 250px;
+      background:linear-gradient(#f0f1a2, );
+      padding: 10px;
+      border-radius:8px;
+      box-shadow: 0 24px 10px rgba(230, 225, 225, 0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      place-content: center;
+      position: relative;
+      
+
+    }
+
+    picture {
+      margin-top: 2px;
+      max-width: 100%;
+      height: auto;
+      box-sizing: border-box;
+      
+    }
+    div h2 {
+      font-weight: 800;
+      color: #070708;
+      margin-bottom: 10px;
+      background-clip: text;
+      background: linear-gradient(90deg, #0f0f0d, #050357);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transition: 0.3s;
+
+    }
+    
+    a {
+      background:linear-gradient();
+      color: #e7e7ee;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Título -->
+  <h1>Inscreva-se no Evento Online</h1>
+
+  <!-- Lista ordenada -->
+
+ 
+
+  <!-- Formulário -->
+  <form>
+    <label id="nome-label" for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required>
+    <p id="cadastro realizado com sucesso!"></p>
+
+    <label>
+      <input type="checkbox" name="termos" required>
+      Aceito os termos de participaçã
+    
+    </label>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- Tabela -->
+  <table>
+    <tr>
+      <th>Nome do Palestrante</th>
+      <th>Tema</th>
+    </tr>
+    <tr>
+      <td>Ana Souza</td>
+      <td>Introdução à Programação Web</td>
+    </tr>
+    <tr>
+      <td>Renan M Teodoro</td>
+      <td>Boas Práticas de HTML e CSS</td>
+    </tr>
+  </table>
+<div id="conteiner">
+  <div class="card">
+    <h2>Renan M Teodoro</h2>
+    <p> Palestrante especializado em desenvolvimento web.</p>
+    
+    <picture>
+      <img src="IMG-20230102-WA0000.jpg" alt="Foto de Renan M Teodoro" style="width:100%; border-radius: 8px;">
+    </picture>
+  </div>
+
+</div>
+</body>
+
+<a href="https://www.whatsapp.com/" > Tire suas dúvidas &#128071 <button>whatsApp</button></a>
+<footer>
+  <p style="text-align: center; color: #f7f7f8;">&copy; 2026 Evento Online. Todos os direitos reservados.</p>
+</footer>
+</html>
